@@ -1,0 +1,17 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos del IDE (PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Imágenes generadas (como nuestro gráfico)
+*.png
+*.jpg
+*.gif
